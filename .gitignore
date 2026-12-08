@@ -1,0 +1,33 @@
+# ===== Rime / 鼠须管 配置仓库 =====
+
+# 编译缓存：每次部署都会重新生成，约 15M，不需要提交
+/build/
+
+# 同步目录：内含本机 installation_id 和词库快照，属于设备数据
+/sync/
+
+# 上游带来的键盘布局文件，macOS 用不到，不必提交
+/仓键盘布局/
+
+# 设备与部署状态：换机器后自动重建，提交了反而会带来 installation_id 冲突
+/installation.yaml
+/user.yaml
+
+# 个人词频与用户词典：记录你平时打过的词，含个人用词和姓名，不建议公开
+/user.txt
+*.userdb.txt
+*.userdb/
+*.userdb.kct
+*.userdb.bin
+
+# 编辑器与系统杂项
+.DS_Store
+._*
+*.save
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.log
+crash.dmp

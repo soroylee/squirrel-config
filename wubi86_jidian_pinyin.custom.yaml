@@ -1,0 +1,13 @@
+patch:
+  engine/processors:
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - lua_processor@*kp_digit_commit_processor
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  translator/enable_user_dict: true   # 开启用户词典（词频学习）
+  translator/encode_commit_history: false   # 对已上屏的词自动造词
